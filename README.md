@@ -77,10 +77,3 @@ docker run -p 3000:3000 --env-file .env cc-backend
 ## Project Notes
 
 This repository was created for a school project and may evolve as additional CC mobile app features are added.
-
-## License
-
-ISC
-```
-
-If you want, I can also make it more polished, more student/project-style, or tailored to the actual API routes and features in the code.
