@@ -1,8 +1,3 @@
-I can help draft it, but I wasn’t able to create the file from here because the repository update needs the file’s current identifier first.
-
-Here’s a ready-to-use `README.md` for your school project:
-
-```markdown
 # CC Backend
 
 Backend API for the CC mobile application.
