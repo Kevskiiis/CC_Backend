@@ -2,7 +2,7 @@
 
 Backend API for the CC mobile application.
 
-This project was built as a school project and is intended to support the backend services for the CC mobile app. It is currently implemented in JavaScript with Node.js and Express.
+This project was built as a school project and is intended to support the backend services for the CC mobile app (another personal project). It is currently implemented in JavaScript with Node.js and Express.
 
 ## Features
 
